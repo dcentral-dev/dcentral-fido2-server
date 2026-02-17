@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-fido2-server:
+    build: ..
+    image: dcentral-fido2-server:latest
+    container_name: dcentral-fido2-server-did
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
